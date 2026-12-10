@@ -13,8 +13,11 @@ Abrindo o nosso terminal no kali Linux faço uma varredura usando um comando "nm
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/8fbd370c-b2a4-4e1b-b660-69fa766d6301" />
 
 ## Simulação de tentativas em formulário web
-com a pagina na web Damn Vulnerable Web Application (DVWA) uma pagina voltada para testes de ataques vemos uma pagina que solicita um login e senha 
+com a pagina na web Damn Vulnerable Web Application (DVWA) uma pagina voltada para testes de ataques vemos uma pagina que solicita um login e senha, criado novamente wordlist para realizarmos a automoção de tentativas no formulario  
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/b341c7b6-8bdd-4ee8-a0a4-fb7bda8aa8eb" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/3b07fdf9-f9dd-4156-afa4-ec5a54721aee" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/25258834-b62b-44fd-960e-f44e2b3d0481" />
+
 
 
 
