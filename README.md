@@ -13,10 +13,13 @@ Abrindo o nosso terminal no kali Linux faço uma varredura usando um comando "nm
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/8fbd370c-b2a4-4e1b-b660-69fa766d6301" />
 
 ## Simulação de tentativas em formulário web
-com a pagina na web Damn Vulnerable Web Application (DVWA) uma pagina voltada para testes de ataques vemos uma pagina que solicita um login e senha, criado novamente wordlist para realizarmos a automoção de tentativas no formulario  
+com a pagina na web Damn Vulnerable Web Application (DVWA) uma pagina voltada para testes de ataques vemos uma pagina que solicita um login e senha, criado novamente wordlist para realizarmos a automação de tentativas no formulário e conseguir uma combinação de sucesso tivemos acesso a pagina
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/b341c7b6-8bdd-4ee8-a0a4-fb7bda8aa8eb" />
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/3b07fdf9-f9dd-4156-afa4-ec5a54721aee" />
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/25258834-b62b-44fd-960e-f44e2b3d0481" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/928f6e4f-5bb9-4eb6-8010-fdaba839ec3c" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/3d6c864d-ddef-4e2e-b33a-720ade242acd" />
+
 
 
 
