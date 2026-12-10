@@ -6,6 +6,8 @@ montei o ambiente de teste usando os VMs KAli Linux para simular os ataque ao Me
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/455f403a-411b-418c-a768-d9ba520c86e6" />
 
 ## Simulão de FTP
-Abrindo o nosso terminal no kali Linux faço uma enumeração usando um comando "nmap -V" onde localizo um host com algumas portas abertas (sendo um ambiente  controlado sabemos que esse IP é da nossa outra maquina)  e vemos que algumas portas estão abertas sendo uma a FTP
+Abrindo o nosso terminal no kali Linux faço uma varredura usando um comando "nmap -V" onde localizo um host com algumas portas abertas (sendo um ambiente  controlado sabemos que esse IP é da nossa outra maquina)  e vemos que algumas portas estão abertas sendo uma a FTP, ao se conectar com essa porta e a mesma pedir um usuário e senha criamos wordlits e usamos a ferramenta medusa para força o acesso e conseguir a comunicação com o FTP 
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/e0deb2a1-d6c9-47ab-be84-a2fa84195966" />
+
 
 
