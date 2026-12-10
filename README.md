@@ -7,12 +7,15 @@ montei o ambiente de teste usando os VMs KAli Linux para simular os ataque ao Me
 
 ## Simulação de FTP
 Abrindo o nosso terminal no kali Linux faço uma varredura usando um comando "nmap -V" onde localizo um host com algumas portas abertas (sendo um ambiente  controlado sabemos que esse IP é da nossa outra maquina)  e vemos que algumas portas estão abertas sendo uma a FTP, ao se conectar com essa porta e a mesma pedir um usuário e senha criamos wordlits e usamos a ferramenta medusa para força o acesso encontrando login e senhas validas e assim conseguindo a  comunicação com o FTP 
---podendo evitar esse tipo de ataque evitando tipos de serviços desnecessários, usar protocolos mais modernos e senha mais longas e dificeis de adivinhar 
+--podendo evitar esse tipo de ataque evitando tipos de serviços desnecessários, usar protocolos mais modernos mantendo sempre atualizados, senha mais longas e difíceis de decifra, autentifica de dois fatores 
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/e0deb2a1-d6c9-47ab-be84-a2fa84195966" />
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/de29eb37-bf81-4d53-9951-178230c80be3" />
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/8fbd370c-b2a4-4e1b-b660-69fa766d6301" />
 
-##
+##simulação de tentativas em formulário web
+com a pagina na web Damn Vulnerable Web Application (DVWA) uma pagina voltada para testes de ataques vemos uma pagina que solicita um login e senha 
+
+
 
 
 
