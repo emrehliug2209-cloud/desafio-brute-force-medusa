@@ -12,8 +12,9 @@ Abrindo o nosso terminal no kali Linux faço uma varredura usando um comando "nm
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/de29eb37-bf81-4d53-9951-178230c80be3" />
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/8fbd370c-b2a4-4e1b-b660-69fa766d6301" />
 
-##simulação de tentativas em formulário web
+## Simulação de tentativas em formulário web
 com a pagina na web Damn Vulnerable Web Application (DVWA) uma pagina voltada para testes de ataques vemos uma pagina que solicita um login e senha 
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/b341c7b6-8bdd-4ee8-a0a4-fb7bda8aa8eb" />
 
 
 
