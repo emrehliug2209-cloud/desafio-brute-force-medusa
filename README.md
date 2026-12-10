@@ -19,6 +19,10 @@ com a pagina na web Damn Vulnerable Web Application (DVWA) uma pagina voltada pa
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/25258834-b62b-44fd-960e-f44e2b3d0481" />
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/928f6e4f-5bb9-4eb6-8010-fdaba839ec3c" />
 
+##Simulando ataque password spraying em SMB
+
+nesta simularemos um ataque a uma com serviço SMB (Server Message Block) mal programado e com a ideia de vazamento de lista de   
+
 
 
 
