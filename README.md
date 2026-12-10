@@ -1,1 +1,10 @@
 # desafio-brute-force-medusa
+simular ataques de força bruta em um laboratório controlado para entender como acontecem e como evitá-los.
+montei o ambiente de teste usando os VMs KAli Linux para simular os ataque ao Metasploitable 2/DVWA no VirtualBox usando rede host-only pois isola a máquina virtual (VM) da internet e da rede física local, permitindo comunicação apenas entre as próprias VMs e com o computador hospedeiro(configurações utilizadas) 
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/91866931-755f-408d-8dbd-033a2d2dabaf" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/455f403a-411b-418c-a768-d9ba520c86e6" />
+
+## Simulão de FTP
+Abrindo o nosso terminal no kali Linux faço uma varredura usando o comando "nmap -V" onde localizo um host com algumas portas abertas (sendo um ambiente  
+
+
